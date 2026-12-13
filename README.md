@@ -32,8 +32,6 @@ After graduating, I hope to work in the neurotechnology / BCI industry on data a
 
 **Adolescent Fertility & Female Education Dashboard (Team of 2, R & Python, 2025).** With a teammate, I studied how female education relates to adolescent fertility across countries. I led the modeling: I fitted and diagnosed multiple regression models on 2,000+ country-year observations, then turned the results into an interactive Streamlit app with Plotly charts and a regression-based predictor so viewers could explore the data themselves. [Link to live app] · [Link to GitHub repo]
 
-**DATA401 Final Project (Fall 2026).** [One paragraph: the question you asked, the data you used, your methods, what you found, and what you'd do next.]
-
 ## Resume
 
 [Download my resume (PDF)](resume.pdf)
